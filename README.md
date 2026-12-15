@@ -10,7 +10,7 @@ I build data pipelines and like turning messy raw data into clean, reliable tabl
 End-to-end ETL pipeline (team of six): Python event generator → Kafka → Amazon S3 (boto3 sync) → Spark processing with an explicit schema for data quality → delay and resource-use aggregates by stand and flight → Power BI.
 `Kafka` `Spark` `AWS S3` `Python` `Power BI`
 
-**♻️ Garbage Classification with hybrid CNN models** (M.Sc. final project)
+**♻️ [Garbage Classification with hybrid CNN models](https://github.com/joevinnnyrozario/garbage-classifier)** (M.Sc. final project)
 ResNet50, EfficientNet-B0 + ResNet50 attention fusion and frozen-CNN + SVM on 12,259 images across 10 classes, ~96% test accuracy. Validated with multi-seed runs, McNemar tests and a leakage check; deployed as a Gradio app with Grad-CAM.
 `PyTorch` `Scikit-learn` `Gradio`
 
@@ -21,6 +21,10 @@ Spotify trend analysis (Pandas cleaning, IQR outliers, feature profiling) and a 
 Random Forest sales forecasting and K-Means store segmentation, evaluated on MAE, RMSE, MAPE and R².
 
 **🚇 TunnelGuard AI** – real-time IoT gas and temperature alert system (ESP8266). 1st place out of 12 teams.
+
+**🌬️ [Smart Tunnel Exhaust System](https://github.com/joevinnnyrozario/Smart-Tunnel-Exhaust-System)** (team project)
+ESP8266 sensors → MQTT → Node-RED → Python pipeline (cleaning, Isolation Forest outlier removal, feature engineering) → Random Forest models that set exhaust-fan speed, with a Flask dashboard.
+`IoT` `MQTT` `Python` `Scikit-learn` `Flask`
 
 ## 🛠️ Tech stack
 
