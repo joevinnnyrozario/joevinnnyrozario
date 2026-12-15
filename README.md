@@ -17,8 +17,9 @@ ResNet50, EfficientNet-B0 + ResNet50 attention fusion and frozen-CNN + SVM on 12
 **📊 [Data analysis projects](https://github.com/joevinnnyrozario/projects)**
 Spotify trend analysis (Pandas cleaning, IQR outliers, feature profiling) and a parking-lot allocation simulation.
 
-**📈 Walmart Sales Forecasting & Store Segmentation**
-Random Forest sales forecasting and K-Means store segmentation, evaluated on MAE, RMSE, MAPE and R².
+**📈 [Walmart Sales Forecasting & Store Segmentation](https://github.com/joevinnnyrozario/walmart-sales-forecasting)**
+45 stores, 6,435 weekly rows. K-Means store segmentation, holiday-impact t-test, and a Random Forest with per-store lag features and a time-based split: **MAPE 5.85%, R² 0.98**.
+`Pandas` `Scikit-learn` `SciPy`
 
 **🚇 TunnelGuard AI** – real-time IoT gas and temperature alert system (ESP8266). 1st place out of 12 teams.
 
