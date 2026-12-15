@@ -6,9 +6,9 @@ I build data pipelines and like turning messy raw data into clean, reliable tabl
 
 ## 🔧 Featured projects
 
-**✈️ Airport Ground Operations Analytics – distributed data pipeline**
-End-to-end ETL pipeline (team of six): Python event generator → Kafka → Amazon S3 (boto3 sync) → Spark processing with an explicit schema for data quality → delay and resource-use aggregates by stand and flight → Power BI.
-`Kafka` `Spark` `AWS S3` `Python` `Power BI`
+**✈️ [Airport Ground Operations Analytics – distributed data pipeline](https://github.com/joevinnnyrozario/airport-ground-operations-analytics)** (team of six; I built the PySpark processing layer)
+Python event generator → Kafka → Amazon S3 → boto3 sync → PySpark with an explicit schema → delay and resource-use aggregates by operation, stand and flight → Power BI.
+`Kafka` `PySpark` `AWS S3` `boto3` `Power BI`
 
 **♻️ [Garbage Classification with hybrid CNN models](https://github.com/joevinnnyrozario/garbage-classifier)** (M.Sc. final project)
 ResNet50, EfficientNet-B0 + ResNet50 attention fusion and frozen-CNN + SVM on 12,259 images across 10 classes, ~96% test accuracy. Validated with multi-seed runs, McNemar tests and a leakage check; deployed as a Gradio app with Grad-CAM.
