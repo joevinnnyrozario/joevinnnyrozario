@@ -1,0 +1,42 @@
+# Hi, I'm Joe Vinny Rozario 👋
+
+**Aspiring Data Engineer** · M.Sc. Big Data Analytics, St. Joseph's University, Bengaluru
+
+I build data pipelines and like turning messy raw data into clean, reliable tables. Most of my work is in **Python, SQL, Apache Spark, Kafka and AWS**.
+
+## 🔧 Featured projects
+
+**✈️ Airport Ground Operations Analytics – distributed data pipeline**
+End-to-end ETL pipeline (team of six): Python event generator → Kafka → Amazon S3 (boto3 sync) → Spark processing with an explicit schema for data quality → delay and resource-use aggregates by stand and flight → Power BI.
+`Kafka` `Spark` `AWS S3` `Python` `Power BI`
+
+**♻️ Garbage Classification with hybrid CNN models** (M.Sc. final project)
+ResNet50, EfficientNet-B0 + ResNet50 attention fusion and frozen-CNN + SVM on 12,259 images across 10 classes, ~96% test accuracy. Validated with multi-seed runs, McNemar tests and a leakage check; deployed as a Gradio app with Grad-CAM.
+`PyTorch` `Scikit-learn` `Gradio`
+
+**📊 [Data analysis projects](https://github.com/joevinnnyrozario/projects)**
+Spotify trend analysis (Pandas cleaning, IQR outliers, feature profiling) and a parking-lot allocation simulation.
+
+**📈 Walmart Sales Forecasting & Store Segmentation**
+Random Forest sales forecasting and K-Means store segmentation, evaluated on MAE, RMSE, MAPE and R².
+
+**🚇 TunnelGuard AI** – real-time IoT gas and temperature alert system (ESP8266). 1st place out of 12 teams.
+
+## 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL, Java, R |
+| Data engineering | Apache Spark, Kafka, Hadoop, Hive, ETL pipelines, data quality checks |
+| Databases & cloud | MySQL, MongoDB, AWS (S3, EC2, IAM) |
+| Analysis & ML | Pandas, NumPy, Scikit-learn, PyTorch |
+| Visualisation | Power BI, Tableau, Qlik Sense, Matplotlib, Plotly |
+| Tooling | Git, Docker, Kubernetes, Linux, Jupyter |
+
+## 🏅 Certifications
+
+Qlik Sense Data Architect · Qlik Sense Business Analyst · Qlik Data Analytics · Celonis Foundations · Introduction to MongoDB (NPTEL) · +5 more
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/joe-vinny-rozario-29b1b8282) · joevinnnyrozario@gmail.com · Bengaluru, India
